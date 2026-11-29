@@ -9,5 +9,6 @@ dark, modern editor.
 <img width="1912" height="1006" alt="image" src="https://github.com/user-attachments/assets/19247aa7-24f6-436b-be02-999fc3a9427a" />
 
 
-<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/7bd60f4c-0c03-4fda-9238-86cad4b37953" />
+<img width="1906" height="1017" alt="image" src="https://github.com/user-attachments/assets/e88ce97b-23d4-4ff0-b6ef-ef971bac47d9" />
+
 
