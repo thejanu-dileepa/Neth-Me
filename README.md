@@ -15,12 +15,6 @@
 
 ---
 
-## 📖 About
-
-**නෙත්Me** *(pronounced "neth-me", Sinhala for **"eye"**)* brings fast, accurate AI subtitle generation and flexible text editing straight to your Windows desktop. Designed with a sleek, dark-mode editing interface, it makes captioning and styling video content effortless for creators.
-
----
-
 ## ✨ Features
 
 - **🤖 AI-Generated Subtitles:** Automatically transcribe and sync subtitles for your videos.
